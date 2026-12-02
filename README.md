@@ -21,13 +21,13 @@ Awesome Ethereum Rust repos
 
 ## Consensus
 
-* [libp2p](https://github.com/libp2p/rust-libp2p) ⭐ 5,658 | 🐛 314 | 🌐 Rust | 📅 2026-11-28.
+* [libp2p](https://github.com/libp2p/rust-libp2p) ⭐ 5,660 | 🐛 314 | 🌐 Rust | 📅 2026-11-28.
   The Rust implementation of the libp2p networking stack.
-* [Lighthouse](https://github.com/sigp/lighthouse) ⭐ 3,501 | 🐛 590 | 🌐 Rust | 📅 2026-12-01.
+* [Lighthouse](https://github.com/sigp/lighthouse) ⭐ 3,502 | 🐛 593 | 🌐 Rust | 📅 2026-12-02.
   Ethereum consensus client.
-* [grandine](https://github.com/grandinetech/grandine) ⭐ 286 | 🐛 119 | 🌐 Rust | 📅 2026-11-30.
+* [grandine](https://github.com/grandinetech/grandine) ⭐ 286 | 🐛 117 | 🌐 Rust | 📅 2026-12-02.
   High performance Ethereum consensus client.
-* [discv5](https://github.com/sigp/discv5) ⭐ 194 | 🐛 15 | 🌐 Rust | 📅 2026-09-23.
+* [discv5](https://github.com/sigp/discv5) ⭐ 194 | 🐛 16 | 🌐 Rust | 📅 2026-09-23.
   Rust implementation of Discovery v5.
 * [ethereum-consensus](https://github.com/ralexstokes/ethereum-consensus) ⭐ 152 | 🐛 48 | 🌐 Rust | 📅 2025-07-18.
   A library for interacting with Ethereum consensus objects.
@@ -36,9 +36,9 @@ Awesome Ethereum Rust repos
 
 ## Execution
 
-* [Reth](https://github.com/paradigmxyz/reth) ⭐ 5,868 | 🐛 284 | 🌐 Rust | 📅 2026-12-01.
+* [Reth](https://github.com/paradigmxyz/reth) ⭐ 5,871 | 🐛 297 | 🌐 Rust | 📅 2026-12-02.
   Ethereum execution client.
-* [ethrex](https://github.com/lambdaclass/ethrex) ⭐ 917 | 🐛 1,089 | 🌐 Rust | 📅 2026-11-30.
+* [ethrex](https://github.com/lambdaclass/ethrex) ⭐ 916 | 🐛 1,093 | 🌐 Rust | 📅 2026-12-02.
   Lambda Ethereum Rust Execution client.
 * [Akula](https://github.com/akula-bft/akula) ⚠️ Archived.
   Ethereum execution client - deprecated.
@@ -52,7 +52,7 @@ Awesome Ethereum Rust repos
 
 ## EVM - Ethereum Virtual Machine
 
-* [Revm](https://github.com/bluealloy/revm/) ⭐ 2,263 | 🐛 136 | 🌐 Rust | 📅 2026-11-25.
+* [Revm](https://github.com/bluealloy/revm/) ⭐ 2,265 | 🐛 135 | 🌐 Rust | 📅 2026-12-02.
   Rust Ethereum virtual machine (revm) Is EVM written in rust that is focused on speed and simplicity.
 * [create2crunch](https://github.com/0age/create2crunch) ⭐ 539 | 🐛 10 | 🌐 Rust | 📅 2024-08-07.
   A Rust program for finding salts that create gas-efficient Ethereum addresses via CREATE2.
@@ -60,7 +60,7 @@ Awesome Ethereum Rust repos
   Blazingly fast Parallel EVM in Rust.
 * [revmc](https://github.com/paradigmxyz/revmc) ⭐ 294 | 🐛 4 | 🌐 Rust | 📅 2026-10-14.
   JIT and AOT compiler for the Ethereum Virtual Machine, built on Revm.
-* [evm-inspectors](https://github.com/paradigmxyz/evm-inspectors) ⭐ 260 | 🐛 33 | 🌐 Rust | 📅 2026-11-25.
+* [evm-inspectors](https://github.com/paradigmxyz/evm-inspectors) ⭐ 261 | 🐛 33 | 🌐 Rust | 📅 2026-11-25.
   EVM Execution Hooks for revm.
 * [balls](https://github.com/Philogy/balls) ⭐ 194 | 🐛 6 | 🌐 Rust | 📅 2024-11-05.
   A DSL for generating optimal EVM bytecode.
@@ -73,27 +73,27 @@ Awesome Ethereum Rust repos
 
 ## Core
 
-* [Reth](https://github.com/paradigmxyz/reth) ⭐ 5,868 | 🐛 284 | 🌐 Rust | 📅 2026-12-01.
+* [Reth](https://github.com/paradigmxyz/reth) ⭐ 5,871 | 🐛 297 | 🌐 Rust | 📅 2026-12-02.
   Modular, contributor-friendly and blazing-fast implementation of the Ethereum protocol.
 * [ethers-rs](https://github.com/gakonst/ethers-rs/) ⚠️ Archived.
   Complete Ethereum library and wallet implementation.
-* [rust-web3](https://github.com/tomusdrw/rust-web3) ⭐ 1,506 | 🐛 105 | 🌐 Rust | 📅 2026-11-11.
+* [rust-web3](https://github.com/tomusdrw/rust-web3) ⭐ 1,507 | 🐛 105 | 🌐 Rust | 📅 2026-11-11.
   Ethereum JSON-RPC multi-transport client. Rust implementation of web3 library.
-* [alloy](https://github.com/alloy-rs/alloy) ⭐ 1,350 | 🐛 147 | 🌐 Rust | 📅 2026-11-30.
+* [alloy](https://github.com/alloy-rs/alloy) ⭐ 1,350 | 🐛 148 | 🌐 Rust | 📅 2026-12-02.
   Alloy connects applications to blockchains. Transports, Middleware, and Networks for the Alloy project. Rewrite of ethers-rs.
-* [alloy core](https://github.com/alloy-rs/core) ⭐ 971 | 🐛 48 | 🌐 Rust | 📅 2026-11-30.
+* [alloy core](https://github.com/alloy-rs/core) ⭐ 972 | 🐛 49 | 🌐 Rust | 📅 2026-12-02.
   High-performance, well-tested & documented core libraries for Ethereum.
 * [ethers-reth](https://github.com/SorellaLabs/ethers-reth/) ⭐ 269 | 🐛 2 | 🌐 Rust | 📅 2023-10-18.
   An ether-rs middleware to access reth's db directly, bypassing JSON-RPC.
 * [uint](https://github.com/recmo/uint) ⭐ 228 | 🐛 11 | 🌐 Rust | 📅 2026-11-30.
   Rust Uint crate using const-generics.
-* [trie](https://github.com/alloy-rs/trie) ⭐ 163 | 🐛 5 | 🌐 Rust | 📅 2026-11-30.
+* [trie](https://github.com/alloy-rs/trie) ⭐ 163 | 🐛 6 | 🌐 Rust | 📅 2026-12-02.
   Fast Merkle-Patricia Trie (MPT) state root calculator and proof generator for prefix-sorted nibbles.
-* [rlp](https://github.com/alloy-rs/rlp) ⭐ 113 | 🐛 7 | 🌐 Rust | 📅 2026-11-30.
+* [rlp](https://github.com/alloy-rs/rlp) ⭐ 113 | 🐛 8 | 🌐 Rust | 📅 2026-12-02.
   Fast implementation of Ethereum RLP serialization.
 * [ssz-rs](https://github.com/ralexstokes/ssz-rs) ⭐ 112 | 🐛 18 | 🌐 Rust | 📅 2024-10-04.
   Implementation of Ethereum's ssz.
-* [chains](https://github.com/alloy-rs/chains) ⭐ 108 | 🐛 7 | 🌐 Rust | 📅 2026-11-30.
+* [chains](https://github.com/alloy-rs/chains) ⭐ 108 | 🐛 8 | 🌐 Rust | 📅 2026-12-02.
   Canonical type definitions for EIP-155 chains.
 * [enr](https://github.com/sigp/enr) ⭐ 65 | 🐛 5 | 🌐 Rust | 📅 2026-09-22.
   This crate contains an implementation of an Ethereum Node Record (ENR) as specified by EIP-778.
@@ -114,7 +114,7 @@ Awesome Ethereum Rust repos
 
 ## Light Clients
 
-* [Helios](https://github.com/a16z/helios) ⭐ 2,203 | 🐛 127 | 🌐 Rust | 📅 2026-11-25.
+* [Helios](https://github.com/a16z/helios) ⭐ 2,203 | 🐛 130 | 🌐 Rust | 📅 2026-11-25.
   A fast, secure, and portable light client for Ethereum.
 * [Trin](https://github.com/ethereum/trin) ⭐ 439 | 🐛 63 | 🌐 Rust | 📅 2025-09-23.
   An Ethereum portal client: a json-rpc server with nearly instant sync, and low CPU & storage usage.
@@ -125,7 +125,7 @@ Awesome Ethereum Rust repos
 
 ## Scaling
 
-* [c-kzg-4844](https://github.com/ethereum/c-kzg-4844/blob/main/bindings/rust/README.md) ⭐ 179 | 🐛 23 | 🌐 C | 📅 2026-11-01.
+* [c-kzg-4844](https://github.com/ethereum/c-kzg-4844/blob/main/bindings/rust/README.md) ⭐ 179 | 🐛 23 | 🌐 C | 📅 2026-12-01.
   Minimal 4844 version of c-kzg (bindings for Rust).
 * [KZG Ceremony Sequencer](https://github.com/ethereum/kzg-ceremony-sequencer) ⚠️ Archived.
   This implements KZG Ceremony Specification.
@@ -138,7 +138,7 @@ Awesome Ethereum Rust repos
 
 ## PBS - Proposer-Builder Separation
 
-* [Artemis](https://github.com/paradigmxyz/artemis) ⭐ 2,978 | 🐛 34 | 🌐 Rust | 📅 2024-03-05.
+* [Artemis](https://github.com/paradigmxyz/artemis) ⭐ 2,979 | 🐛 34 | 🌐 Rust | 📅 2024-03-05.
   A simple, modular, and fast framework for writing MEV bots.
 * [Brontes](https://github.com/SorellaLabs/brontes) ⭐ 677 | 🐛 21 | 🌐 Rust | 📅 2026-09-08.
   A blazingly fast general purpose blockchain analytics engine specialized in systematic mev detection.
@@ -161,7 +161,7 @@ Awesome Ethereum Rust repos
 
 ## Account Abstraction
 
-* [Rundler](https://github.com/alchemyplatform/rundler) ⭐ 391 | 🐛 52 | 🌐 Rust | 📅 2026-12-01.
+* [Rundler](https://github.com/alchemyplatform/rundler) ⭐ 391 | 🐛 53 | 🌐 Rust | 📅 2026-12-01.
   An ERC-4337 Bundler in Rust - high-performance, modular implementation of an ERC-4337 bundler.
 * [Silius](https://github.com/Vid201/silius/) ⭐ 273 | 🐛 34 | 🌐 Rust | 📅 2025-08-18.
   ERC-4337 (Account Abstraction) - modular and efficient bundler implementation.
@@ -172,9 +172,9 @@ Awesome Ethereum Rust repos
 
 ## ZKP and zkEVM
 
-* [sp1](https://github.com/succinctlabs/sp1) ⭐ 1,774 | 🐛 162 | 🌐 Rust | 📅 2026-12-01.
+* [sp1](https://github.com/succinctlabs/sp1) ⭐ 1,774 | 🐛 164 | 🌐 Rust | 📅 2026-12-02.
   A performant, 100% open-source, contributor-friendly zkVM.
-* [noir-lang](https://github.com/noir-lang/noir) ⭐ 1,454 | 🐛 854 | 🌐 Rust | 📅 2026-12-01.
+* [noir-lang](https://github.com/noir-lang/noir) ⭐ 1,456 | 🐛 848 | 🌐 Rust | 📅 2026-12-02.
   Noir is a domain specific language for zero knowledge proofs.
 * [zkevm-circuits](https://github.com/privacy-scaling-explorations/zkevm-circuits) ⚠️ Archived.
   Circuits for zkEVM.
@@ -188,7 +188,7 @@ Awesome Ethereum Rust repos
   Implementation of halo2 zkSNARK proof system.
 * [chiquito](https://github.com/privacy-scaling-explorations/chiquito) ⚠️ Archived.
   DSL for Halo2 circuits.
-* [rsp](https://github.com/succinctlabs/rsp) ⭐ 165 | 🐛 6 | 🌐 Rust | 📅 2026-11-30.
+* [rsp](https://github.com/succinctlabs/rsp) ⭐ 165 | 🐛 6 | 🌐 Rust | 📅 2026-12-02.
   A minimal implementation of ZKPs of Ethereum block execution using Reth.
 * [sp1-reth](https://github.com/succinctlabs/sp1-reth).
   A performant, type-1 zkEVM written in Rust & SP1.
@@ -206,7 +206,7 @@ Awesome Ethereum Rust repos
 
 ### Arbitrum
 
-* [Stylus](https://github.com/OffchainLabs/stylus-sdk-rs) ⭐ 329 | 🐛 29 | 🌐 Rust | 📅 2026-10-02.
+* [Stylus](https://github.com/OffchainLabs/stylus-sdk-rs) ⭐ 329 | 🐛 31 | 🌐 Rust | 📅 2026-12-01.
   Rust Smart Contracts on Arbitrum.
 
 ### Optimism
@@ -217,13 +217,13 @@ Awesome Ethereum Rust repos
   A testnet open-source Layer 2 from the future, co-designed with the developer tools stack.
 * [kona](https://github.com/ethereum-optimism/kona) ⚠️ Archived.
   A suite of `no_std` components for the OP Stack state transition function.
-* [op-succinct](https://github.com/succinctlabs/op-succinct) ⭐ 216 | 🐛 42 | 🌐 Rust | 📅 2026-11-30.
+* [op-succinct](https://github.com/succinctlabs/op-succinct) ⭐ 216 | 🐛 40 | 🌐 Rust | 📅 2026-12-02.
   Standalone repo to use Kona & SP1 to verify OP Stack blocks.
 * [Reth AlphaNet](https://github.com/paradigmxyz/alphanet) ⚠️ Archived.
   Reth AlphaNet is a testnet OP Stack-compatible rollup aimed at enabling experimentation of bleeding edge Ethereum Research.
 * [optimism-rs](https://github.com/refcell/optimism-rs) ⚠️ Archived.
   Scaling Ethereum, but this time in rust.
-* [op-alloy](https://github.com/alloy-rs/op-alloy) ⭐ 89 | 🐛 8 | 🌐 Rust | 📅 2026-11-30.
+* [op-alloy](https://github.com/alloy-rs/op-alloy) ⭐ 89 | 🐛 9 | 🌐 Rust | 📅 2026-12-02.
   Optimism alloy types.
 * [op-reth](https://github.com/anton-rs/op-reth) ⚠️ Archived.
   Optimism + Reth.
@@ -248,11 +248,11 @@ Awesome Ethereum Rust repos
 
 ### Starknet
 
-* [Cairo](https://github.com/starkware-libs/cairo) ⭐ 1,927 | 🐛 171 | 🌐 Rust | 📅 2026-12-01.
+* [Cairo](https://github.com/starkware-libs/cairo) ⭐ 1,927 | 🐛 168 | 🌐 Rust | 📅 2026-12-02.
   Cairo is the first Turing-complete language for creating provable programs for general computation.
 * [Madara](https://github.com/keep-starknet-strange/madara) ⭐ 521 | 🐛 0 | 🌐 Rust | 📅 2026-11-29.
   Madara is a blazing fast Starknet sequencer, based on substrate.
-* [Starknet Foundry](https://github.com/foundry-rs/starknet-foundry) ⭐ 394 | 🐛 172 | 🌐 Rust | 📅 2026-11-29.
+* [Starknet Foundry](https://github.com/foundry-rs/starknet-foundry) ⭐ 394 | 🐛 177 | 🌐 Rust | 📅 2026-12-02.
   Blazing fast toolkit for developing Starknet contracts.
 * [Papyrus](https://github.com/starkware-libs/papyrus) ⚠️ Archived.
   Papyrus is a Starknet full node written.
@@ -285,9 +285,9 @@ Awesome Ethereum Rust repos
 
 ### Fuel
 
-* [Sway](https://github.com/FuelLabs/sway) ⭐ 61,311 | 🐛 966 | 🌐 Rust | 📅 2026-12-01.
+* [Sway](https://github.com/FuelLabs/sway) ⭐ 61,315 | 🐛 967 | 🌐 Rust | 📅 2026-12-02.
   Sway is a language developed for the Fuel blockchain. It is heavily inspired by Rust and aims to bring modern language development and performance to the blockchain ecosystem.
-* [fuel-core](https://github.com/FuelLabs/fuel-core) ⭐ 56,725 | 🐛 220 | 🌐 Rust | 📅 2026-11-29.
+* [fuel-core](https://github.com/FuelLabs/fuel-core) ⭐ 56,723 | 🐛 220 | 🌐 Rust | 📅 2026-12-02.
   Rust full node implementation of the Fuel v2 protocol.
 * [fuels-rs](https://github.com/FuelLabs/fuels-rs) ⭐ 42,902 | 🐛 77 | 🌐 Rust | 📅 2026-10-19.
   Rust SDK for Fuel.
@@ -304,18 +304,18 @@ Awesome Ethereum Rust repos
 
 ## dApp Development
 
-* [Foundry](https://github.com/foundry-rs/foundry) ⭐ 10,787 | 🐛 271 | 🌐 Rust | 📅 2026-12-01.
+* [Foundry](https://github.com/foundry-rs/foundry) ⭐ 10,795 | 🐛 296 | 🌐 Rust | 📅 2026-12-02.
   Foundry is a blazing fast, portable and modular toolkit for Ethereum application development.
 * [Rivet](https://github.com/paradigmxyz/rivet) ⭐ 929 | 🐛 21 | 🌐 TypeScript | 📅 2025-03-26.
   Developer Wallet & DevTools for Anvil.
-* [solar](https://github.com/paradigmxyz/solar) ⭐ 625 | 🐛 42 | 🌐 Rust | 📅 2026-12-01.
+* [solar](https://github.com/paradigmxyz/solar) ⭐ 625 | 🐛 45 | 🌐 Rust | 📅 2026-12-02.
   Blazingly fast, modular and contributor friendly Solidity compiler, written in Rust.
 
 ## Smart Contracts
 
-* [Fe](https://github.com/ethereum/fe) ⭐ 1,739 | 🐛 176 | 🌐 Rust | 📅 2026-12-01.
+* [Fe](https://github.com/ethereum/fe) ⭐ 1,739 | 🐛 175 | 🌐 Rust | 📅 2026-12-01.
   Emerging smart contract language for the Ethereum blockchain.
-* [Heimdall](https://github.com/Jon-Becker/heimdall-rs) ⭐ 1,648 | 🐛 47 | 🌐 Rust | 📅 2026-11-29.
+* [Heimdall](https://github.com/Jon-Becker/heimdall-rs) ⭐ 1,651 | 🐛 47 | 🌐 Rust | 📅 2026-11-29.
   Heimdall is an advanced EVM smart contract toolkit specializing in bytecode analysis.
 * [Pyrometer](https://github.com/nascentxyz/pyrometer) ⭐ 798 | 🐛 15 | 🌐 Rust | 📅 2025-02-14.
   A tool for analyzing the security and parameters of a solidity smart contract.
@@ -323,12 +323,12 @@ Awesome Ethereum Rust repos
   A low-level assembly language for the Ethereum Virtual Machine built in blazing-fast pure rust.
 * [ethabi](https://github.com/rust-ethereum/ethabi) ⭐ 522 | 🐛 46 | 🌐 Rust | 📅 2023-08-16.
   Encode and decode smart contract invocations.
-* [svm-rs](https://github.com/alloy-rs/svm-rs) ⭐ 291 | 🐛 9 | 🌐 Rust | 📅 2026-11-30.
+* [svm-rs](https://github.com/alloy-rs/svm-rs) ⭐ 292 | 🐛 10 | 🌐 Rust | 📅 2026-12-02.
   Solidity-Compiler Version Manager.
 
 ## Analytics
 
-* [cryo](https://github.com/paradigmxyz/cryo) ⭐ 1,593 | 🐛 82 | 🌐 Rust | 📅 2026-10-20.
+* [cryo](https://github.com/paradigmxyz/cryo) ⭐ 1,597 | 🐛 82 | 🌐 Rust | 📅 2026-10-20.
   cryo is the easiest way to extract blockchain data to parquet, csv, json, or python dataframes.
 * [Ethshadow](https://github.com/ethereum/ethshadow) ⭐ 59 | 🐛 5 | 🌐 Rust | 📅 2025-03-12.
   Simulate a full Ethereum network using Shadow.
@@ -340,4 +340,4 @@ Awesome Ethereum Rust repos
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
